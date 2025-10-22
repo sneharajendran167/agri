@@ -97,3 +97,6 @@ VS Code-->	Interactive analysis environment
 
 The AgriData Explorer provides a comprehensive EDA-driven view of Indian agriculture, helping researchers, policymakers, and analysts gain deeper insights into crop patterns, productivity, and performance across states and years.
 
+@ Contact: 📧 Email: sneharaje167@gmail.com
+
+🌐 LinkedIn: https://www.linkedin.com/in/sneha-rajendiran-2427651b7
